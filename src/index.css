@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0b0b0c;
+  --color-surface: #141416;
+  --color-line: #2a2a2e;
+  --color-line-strong: #63636b;
+  --color-ink: #f2ede4;
+  --color-muted: #b5b0a5;
+  --color-crimson: #c8102e;
+  --color-crimson-hover: #e0173a;
+  --color-gold: #d4a64a;
+
+  --font-display: 'Instrument Serif', serif;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+html {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+/* Themes: set data-theme on <html> in index.html to "aqua", "pink", "duo" or "light". No attribute = black. */
+:root[data-theme='aqua'] {
+  --color-bg: #0a5456;
+  --color-surface: #0e6568;
+  --color-line: #1f7c7f;
+  --color-line-strong: #7bbdbe;
+  --color-ink: #f7f3ea;
+  --color-muted: #d3ebe8;
+  --color-gold: #f2c35b;
+  --color-crimson: #db2777;
+  --color-crimson-hover: #ec4899;
+}
+
+:root[data-theme='pink'] {
+  --color-bg: #831843;
+  --color-surface: #9d174d;
+  --color-line: #be3a73;
+  --color-line-strong: #f2a2c5;
+  --color-ink: #fff7f2;
+  --color-muted: #fbd5e5;
+  --color-gold: #f6cd6b;
+  --color-crimson: #0e7490;
+  --color-crimson-hover: #0891b2;
+}
+
+:root[data-theme='duo'] {
+  --color-bg: #0b2a3c;
+  --color-surface: rgb(255 255 255 / 0.08);
+  --color-line: rgb(255 255 255 / 0.18);
+  --color-line-strong: rgb(255 255 255 / 0.5);
+  --color-ink: #f7f3ea;
+  --color-muted: #d5dbe6;
+  --color-gold: #f6cd6b;
+  --color-crimson: #db2777;
+  --color-crimson-hover: #ec4899;
+}
+
+html[data-theme='duo'] {
+  background-image:
+    radial-gradient(80% 70% at 0% 0%, rgb(20 184 166 / 0.45), transparent 70%),
+    radial-gradient(80% 70% at 100% 100%, rgb(236 72 153 / 0.42), transparent 70%);
+  background-attachment: fixed;
+}
+
+:root[data-theme='light'] {
+  --color-bg: #eefaf8;
+  --color-surface: rgb(255 255 255 / 0.7);
+  --color-line: rgb(20 33 43 / 0.14);
+  --color-line-strong: rgb(20 33 43 / 0.45);
+  --color-ink: #14212b;
+  --color-muted: #4b5b66;
+  --color-gold: #8a5d00;
+  --color-crimson: #be123c;
+  --color-crimson-hover: #e11d48;
+}
+
+html[data-theme='light'] {
+  background-image: linear-gradient(135deg, #d3f5ef 0%, #fdf4f9 50%, #fcdcec 100%);
+  background-attachment: fixed;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-crimson);
+  color: #fff;
+}
