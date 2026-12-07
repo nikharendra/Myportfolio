@@ -1,32 +1,57 @@
-# React + TypeScript + Vite
+# Harendra Singh Yadav | Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal portfolio of a full-stack developer, with two project case studies, built with React and TypeScript.
 
-Currently, two official plugins are available:
+**Live site:** https://portfolio-pi-bice-78.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What's inside
 
-## React Compiler
+- Hero with a canvas particle effect that forms my initials and reacts to the cursor
+- Selected projects with live demos, source links and detailed case studies (architecture, key decisions, testing)
+- Experience, stack, education and credentials
+- Light theme with aqua and pink accents, plus a reduced-motion mode for accessibility
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Projects featured
 
-## Expanding the Oxlint configuration
+- **Referral Hire**: a multi-tenant employee-referral SaaS (React, Node.js, Express, MongoDB, JWT)
+- **AI-FitTrack**: an AI-powered fitness tracker using Strapi and the Google Gemini API
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Tech stack
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+React 19, TypeScript, Vite, Tailwind CSS v4, React Router, Motion (animation), HTML canvas
+
+## Run locally
+
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Then open http://localhost:5173.
+
+```bash
+npm run build     # production build in /dist
+npm run preview   # preview the production build
+```
+
+## Project structure
+
+```
+src/
+  components/   layout pieces and reusable UI
+  sections/     home page sections (Hero, Work, Experience, About, Contact)
+  pages/        full pages (Home, case studies, 404)
+  data/         all content: projects, experience, case studies
+  particles/    canvas particle engine
+  hooks/ lib/   small helpers and shared animation settings
+```
+
+All content lives in `src/data`, so adding a project or editing text doesn't touch the layout code.
+
+## Deployment
+
+Deployed on Vercel. Every push to `main` triggers a new deployment.
+
+## Contact
+
+harendranik2003@gmail.com
