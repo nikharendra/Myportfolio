@@ -39,4 +39,17 @@ export const projects: Project[] = [
     caseStudy: '/work/ai-fittrack',
         image: '/projects/ai-fittrack-dashboard.png',
   },
+  {
+    slug: 'cloudops-desk',
+    title: 'CloudOps Desk',
+    tagline: 'CloudOps Desk — Incident Management Platform',
+    description:
+      'CloudOps Desk is a MERN-stack incident management application designed to help development teams create, assign, monitor, and manage incidents through a centralized platform. It provides role-based access for administrators and engineers, along with dashboard statistics and incident status tracking.',
+    outcome: 'Successfully built and deployed a functional MERN-based incident management platform with role-based ADMIN and ENGINEER workflows. Verified core incident operations in the live application, achieved 21 passing backend tests, and completed frontend linting and production build checks. Documented the project with setup instructions, test results, screenshots, and AI-assisted development activities.',
+    stack: ['React', 'Vite', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'bcrypt', 'Axios', 'Supertest', 'Git', 'GitHub', 'Render'],
+    live: 'https://cloudops-desk-client.onrender.com',
+    github: 'https://github.com/nikharendra/cloudops-desk',
+    caseStudy: '/work/cloudops-desk',
+        image: '/projects/admin-dashboard.png',
+  },
 ]

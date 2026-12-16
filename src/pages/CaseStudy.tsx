@@ -125,7 +125,7 @@ export default function CaseStudy() {
           <div className="grid gap-6 sm:grid-cols-2">
             {study.screens.map((s) => (
               <figure key={s.caption}>
-                <div className="aspect-[16/10] overflow-hidden rounded-lg border border-line bg-surface">
+                <div className="aspect-16/10 overflow-hidden rounded-lg border border-line bg-surface">
                   {s.src ? (
                     <img
                       src={s.src}

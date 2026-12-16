@@ -122,4 +122,65 @@ export const caseStudies: CaseStudy[] = [
       'Improve what the user sees while an analysis is running',
     ],
   },
+  {
+  slug: 'cloudops-desk',
+  title: 'CloudOps Desk',
+  summary:
+    'A MERN-stack incident management platform that helps development teams create, assign, track, and manage incidents. It provides separate ADMIN and ENGINEER workflows with role-based access control and a centralized dashboard.',
+  role:
+    'Full-stack developer: React frontend, Node.js and Express backend, MongoDB integration, authentication, testing, and deployment on Render.',
+  problem:
+    'Managing incidents without a centralized system can make it difficult to track their status, severity, and ownership. CloudOps Desk provides a single platform where administrators can manage incidents, assign engineers, and monitor progress while engineers can view and update their assigned incidents.',
+  flow: [
+    { label: 'User interaction', note: 'React frontend' },
+    { label: 'API request', note: 'Axios communicates with the Express backend' },
+    { label: 'Authentication and authorization', note: 'JWT verification and ADMIN/ENGINEER role checks' },
+    { label: 'Backend processing', note: 'Express controllers and Mongoose models' },
+    { label: 'MongoDB', note: 'stores users and incident records' },
+    { label: 'API response', note: 'frontend displays updated incident information' },
+  ],
+  flowCaption:
+    'The frontend communicates with REST APIs, while the backend verifies user identity and permissions before processing incident operations and interacting with MongoDB.',
+  decisions: [
+    {
+      title: 'Role-based access control',
+      body:
+        'I implemented separate ADMIN and ENGINEER roles using JWT authentication and backend authorization middleware. Administrators can create and assign incidents, while engineers can access and update their assigned incidents. This ensures that permissions are enforced by the backend rather than relying only on frontend restrictions.',
+    },
+    {
+      title: 'MongoDB with Mongoose',
+      body:
+        'I used MongoDB and Mongoose to manage user and incident records. This provides a structured way to define data models, maintain relationships between incidents and assigned engineers, and perform incident management operations.',
+    },
+    {
+      title: 'Backend testing with Node.js test runner and Supertest',
+      body:
+        'I added automated backend tests for authentication, authorization, incident operations, and dashboard functionality. This helped verify API behavior and catch regressions during development.',
+    },
+  ],
+  hardest:
+    'Implementing role-based incident management while keeping frontend access and backend permissions consistent. I had to ensure that administrators could assign incidents to engineers, while engineers could only access the functionality permitted by their role. I verified these workflows through automated backend tests and manual testing on the deployed application.',
+  testing: [
+    '21 backend automated tests passed using the Node.js test runner and Supertest',
+    'Frontend ESLint checks completed successfully',
+    'Vite production build completed successfully',
+    'Verified ADMIN and ENGINEER workflows on the live deployment',
+    'Verified incident creation, assignment, status updates, and persistence after refresh',
+  ],
+  screens: [
+    {
+        caption: 'ADMIN Dashboard',
+        src: '/projects/admin-dashboard.png',
+      },
+      {
+        caption: 'Incident Listing',
+        src: '/projects/incident-details.png',
+      },
+  ],
+  next: [
+    'Expand automated testing to cover more frontend workflows',
+    'Improve incident tracking and dashboard capabilities',
+    'Add further monitoring and reporting features',
+  ],
+},
 ]

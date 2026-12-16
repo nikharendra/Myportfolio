@@ -24,9 +24,8 @@ const wordReveal = {
 }
 
 const proof = [
-  { value: 2, suffix: '', label: 'Live deployed apps' },
-  { value: 14, suffix: '', label: 'Automated tests in Referral Hire' },
-  { value: 100, suffix: '+', label: 'LeetCode problems solved' },
+  { value: 3, suffix: '', label: 'Live deployed apps' },
+  { value: 150, suffix: '+', label: 'LeetCode problems solved' },
 ]
 
 const links = [...site.socials, { label: 'Email', href: `mailto:${site.email}` }]

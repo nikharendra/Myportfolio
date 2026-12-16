@@ -12,7 +12,7 @@ export default function ProjectCard({ project, reversed = false }: ProjectCardPr
   const { title, tagline, description, outcome, stack, live, github, image, caseStudy } = project
 
   const media = (
-    <div className="aspect-[16/10] overflow-hidden rounded-lg border border-line bg-surface transition group-hover:border-gold">
+    <div className="aspect-16/10 overflow-hidden rounded-lg border border-line bg-surface transition group-hover:border-gold">
       {image ? (
         <img
           src={image}
